@@ -1,0 +1,52 @@
+[
+  {
+    "file": "atelier.css",
+    "sha256": "a74d7b0901d790a372945e9d06ae098a182b3c44236ebf2def59cb845e9accd5",
+    "identical": true
+  },
+  {
+    "file": "core.js",
+    "sha256": "82f5e97ee4c021f60aa7ba978b61a949a7b8d6f268fd149cadb4039a1a6b0532",
+    "identical": true
+  },
+  {
+    "file": "financial.js",
+    "sha256": "6e993312031657c7b668152de7e5ad712b8a75218113fbdfe1a6ce8bdc00febb",
+    "identical": true
+  },
+  {
+    "file": "index.html",
+    "sha256": "c85fc1b3c0786dfa9421a0ae53b9db6300aad36a09495b8636ab24979ed95af8",
+    "identical": true
+  },
+  {
+    "file": "mark.svg",
+    "sha256": "d1fd4808eabde8e9a4b378fffe05f44dbaccb8e94b3c808a5c3c72ddf6770d9c",
+    "identical": true
+  },
+  {
+    "file": "portal.js",
+    "sha256": "4329c528c3002cef1032886b40ddb34aed5a642b6717874a2bed465f100cfd4b",
+    "identical": true
+  },
+  {
+    "file": "recovery.js",
+    "sha256": "28d60000c8e6d6dfc25761f154d7cf37910c938abf2bdf7ac0490656aa77aa55",
+    "identical": true
+  },
+  {
+    "file": "site.css",
+    "sha256": "273d334cca6ed5d0e1916481e6ff0e527c312710934f750232505cc22d7a4bd7",
+    "identical": true
+  },
+  {
+    "file": "site.js",
+    "sha256": "b68e6ec983094adceb71bed19be6c6b5db572df90de095b20f9ff477849d9809",
+    "identical": true
+  },
+  {
+    "file": "assets\\editorial.png",
+    "sha256": "e8474ce132875e1e9a3952597b0d0996cee3d333156eb7b79f8a1f8ac5dc7c85",
+    "identical": true
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "time": 1795156781.1930568,
+    "cpu_process_percent": 4.7,
+    "rss_mb": 78.26953125
+  },
+  {
+    "time": 1795156782.2016711,
+    "cpu_process_percent": 0.0,
+    "rss_mb": 78.27734375
+  },
+  {
+    "time": 1795156783.204996,
+    "cpu_process_percent": 0.0,
+    "rss_mb": 78.27734375
+  },
+  {
+    "time": 1795156784.2067628,
+    "cpu_process_percent": 0.0,
+    "rss_mb": 78.27734375
+  },
+  {
+    "time": 1795156785.2136247,
+    "cpu_process_percent": 21.5,
+    "rss_mb": 80.53125
+  },
+  {
+    "time": 1795156786.2190945,
+    "cpu_process_percent": 7.8,
+    "rss_mb": 80.53515625
+  },
+  {
+    "time": 1795156787.223045,
+    "cpu_process_percent": 7.8,
+    "rss_mb": 80.82421875
+  },
+  {
+    "time": 1795156788.2264967,
+    "cpu_process_percent": 7.7,
+    "rss_mb": 80.9296875
+  },
+  {
+    "time": 1795156789.2321644,
+    "cpu_process_percent": 6.2,
+    "rss_mb": 80.93359375
+  },
+  {
+    "time": 1795156790.2376435,
+    "cpu_process_percent": 9.4,
+    "rss_mb": 81.00390625
+  },
+  {
+    "time": 1795156791.2420573,
+    "cpu_process_percent": 4.6,
+    "rss_mb": 81.06640625
+  }
+]

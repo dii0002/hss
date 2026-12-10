@@ -1,0 +1,3 @@
+# Optional driver for Microsoft SQL Server connectivity.
+# Also install Microsoft ODBC Driver 18 for SQL Server at the OS level.
+pyodbc>=5.1,<6

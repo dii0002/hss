@@ -1,0 +1,10 @@
+{
+  "api_ready": true,
+  "streamlit_ready": true,
+  "home_http": 200,
+  "existing_owner_login": true,
+  "report_http": 200,
+  "excel_http": 200,
+  "second_launch_reuses_server": true,
+  "temporary_database_cleaned": true
+}

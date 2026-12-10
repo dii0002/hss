@@ -1,0 +1,7 @@
+{
+  "mutation": "ServiceInput price minimum 0 → -100",
+  "exit_code": 1,
+  "detected": true,
+  "original_source_unchanged": true,
+  "result": " ===========================\nFAILED tests/test_system.py::test_invalid_service_validation[change0] - Asser...\n1 failed, 5 passed, 32 deselected, 1 warning in 21.12s\n"
+}

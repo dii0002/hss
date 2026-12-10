@@ -1,0 +1,327 @@
+{
+  "Users": [
+    {
+      "UserId": "1",
+      "RoleId": "1",
+      "FullName": "Данияр Нұрғалиұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "2",
+      "RoleId": "2",
+      "FullName": "Әсел Ахметқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "3",
+      "RoleId": "3",
+      "FullName": "Әли Бекенұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333",
+      "Specialty": "Стилист",
+      "Color": "#47776b"
+    },
+    {
+      "UserId": "4",
+      "RoleId": "3",
+      "FullName": "Айна Серікқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333",
+      "Specialty": "Колорист",
+      "Color": "#b87959"
+    },
+    {
+      "UserId": "5",
+      "RoleId": "3",
+      "FullName": "Аружан Дәулетқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333",
+      "Specialty": "Әмбебап шебер",
+      "Color": "#71629c"
+    },
+    {
+      "UserId": "6",
+      "RoleId": "3",
+      "FullName": "Данияр Қасымұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333",
+      "Specialty": "Барбер",
+      "Color": "#6286a3"
+    },
+    {
+      "UserId": "7",
+      "RoleId": "3",
+      "FullName": "Динара Смағұлқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333",
+      "Specialty": "Жетекші стилист",
+      "Color": "#a1738c"
+    },
+    {
+      "UserId": "8",
+      "RoleId": "4",
+      "FullName": "Бижанқызы Дидар",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "9",
+      "RoleId": "4",
+      "FullName": "Арман Әлиұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "10",
+      "RoleId": "4",
+      "FullName": "Қайрат Бексұлтанұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "11",
+      "RoleId": "4",
+      "FullName": "Динара Жұмабекқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "12",
+      "RoleId": "4",
+      "FullName": "Бауыржан Сәрікұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "13",
+      "RoleId": "4",
+      "FullName": "Әлия Оспанқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "14",
+      "RoleId": "4",
+      "FullName": "Нұрсұлтан Есенұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "15",
+      "RoleId": "4",
+      "FullName": "Айнұр Нұрғалиқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "16",
+      "RoleId": "4",
+      "FullName": "Азамат Бекмағанбетұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "17",
+      "RoleId": "4",
+      "FullName": "Нағима Жолдасқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "18",
+      "RoleId": "4",
+      "FullName": "Ерасыл Тұрсынұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "19",
+      "RoleId": "4",
+      "FullName": "Айгерім Сайлаубекқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "20",
+      "RoleId": "4",
+      "FullName": "Әлихан Маратұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "21",
+      "RoleId": "4",
+      "FullName": "Мадина Сүлейменқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "22",
+      "RoleId": "4",
+      "FullName": "Болат Ахметұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "23",
+      "RoleId": "4",
+      "FullName": "Жанар Омарқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "24",
+      "RoleId": "4",
+      "FullName": "Нұрасыл Ержанұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "25",
+      "RoleId": "4",
+      "FullName": "Кәусар Сәдуақасқызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "26",
+      "RoleId": "4",
+      "FullName": "Мұрат Таспаұлы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    },
+    {
+      "UserId": "27",
+      "RoleId": "4",
+      "FullName": "Зере Ысқаққызы",
+      "CreatedAt": "2026-10-01 08:27:53.7833333"
+    }
+  ],
+  "Services": [
+    {
+      "ServiceId": "1",
+      "ServiceCode": "SRV-M01",
+      "CategoryId": "1",
+      "ServiceName": "Ерлердің классикалық шаш қиюы",
+      "Description": "Бас жуу, шаш қию, сәндеу",
+      "BasePrice": "5000.00",
+      "DurationMinutes": "45",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "2",
+      "ServiceCode": "SRV-M02",
+      "CategoryId": "1",
+      "ServiceName": "Сақалды сәндеу",
+      "Description": "Сақал мен мұрттың пішінін түзету",
+      "BasePrice": "3500.00",
+      "DurationMinutes": "30",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "3",
+      "ServiceCode": "SRV-M03",
+      "CategoryId": "1",
+      "ServiceName": "Балаларға шаш қию",
+      "Description": "12 жасқа дейінгі ұлдарға",
+      "BasePrice": "4000.00",
+      "DurationMinutes": "30",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "4",
+      "ServiceCode": "SRV-W01",
+      "CategoryId": "2",
+      "ServiceName": "Әйелдердің шаш қиюы мен сәндеуі",
+      "Description": "Кез келген күрделіліктегі шаш қию",
+      "BasePrice": "8000.00",
+      "DurationMinutes": "60",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "5",
+      "ServiceCode": "SRV-W02",
+      "CategoryId": "2",
+      "ServiceName": "Кешкі сән үлгісі",
+      "Description": "Мерекелік укладка жасау",
+      "BasePrice": "12000.00",
+      "DurationMinutes": "90",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "6",
+      "ServiceCode": "SRV-C01",
+      "CategoryId": "3",
+      "ServiceName": "Бір тонға бояу",
+      "Description": "Классикалық бояу",
+      "BasePrice": "15000.00",
+      "DurationMinutes": "120",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "7",
+      "ServiceCode": "SRV-C02",
+      "CategoryId": "3",
+      "ServiceName": "Күрделі бояу (Airtouch/Balayage)",
+      "Description": "Түстердің біртіндеп ауысуымен бояу",
+      "BasePrice": "28000.00",
+      "DurationMinutes": "180",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "8",
+      "ServiceCode": "SRV-C03",
+      "CategoryId": "3",
+      "ServiceName": "Шашқа тон беру",
+      "Description": "Шаш реңкін жаңарту",
+      "BasePrice": "10000.00",
+      "DurationMinutes": "60",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "9",
+      "ServiceCode": "SRV-C04",
+      "CategoryId": "4",
+      "ServiceName": "Кератинмен қалпына келтіру",
+      "Description": "Шашты емдеу және тегістеу",
+      "BasePrice": "20000.00",
+      "DurationMinutes": "120",
+      "IsActive": "1"
+    },
+    {
+      "ServiceId": "10",
+      "ServiceCode": "SRV-C05",
+      "CategoryId": "4",
+      "ServiceName": "СПА-күтім процедурасы",
+      "Description": "Шашты азықтандыру мен ылғалдандыру",
+      "BasePrice": "7000.00",
+      "DurationMinutes": "40",
+      "IsActive": "1"
+    }
+  ],
+  "ServiceCategories": [
+    {
+      "CategoryId": "1",
+      "CategoryName": "Ерлер залы",
+      "Description": "Шаш қию, сақалды сәндеу және пішіндеу"
+    },
+    {
+      "CategoryId": "2",
+      "CategoryName": "Әйелдер залы",
+      "Description": "Шаш қию, сәндеу, сән үлгілерін жасау"
+    },
+    {
+      "CategoryId": "3",
+      "CategoryName": "Колористика",
+      "Description": "Шаш бояу, мелирлеу, тон беру"
+    },
+    {
+      "CategoryId": "4",
+      "CategoryName": "Күтім мен қалпына келтіру",
+      "Description": "СПА-емдеу процедуралары, кератин"
+    }
+  ],
+  "Workplaces": [
+    {
+      "WorkplaceId": "1",
+      "WorkplaceName": "№1 Орындық (Ерлер залы)",
+      "IsActive": "1"
+    },
+    {
+      "WorkplaceId": "2",
+      "WorkplaceName": "№2 Орындық (Ерлер залы)",
+      "IsActive": "1"
+    },
+    {
+      "WorkplaceId": "3",
+      "WorkplaceName": "№3 Орындық (Әйелдер залы)",
+      "IsActive": "1"
+    },
+    {
+      "WorkplaceId": "4",
+      "WorkplaceName": "№4 Орындық (Әйелдер залы)",
+      "IsActive": "1"
+    },
+    {
+      "WorkplaceId": "5",
+      "WorkplaceName": "VIP-Зал",
+      "IsActive": "1"
+    }
+  ]
+}

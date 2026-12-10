@@ -1,0 +1,46 @@
+services:
+  backend:
+    build:
+      context: .
+      target: runtime
+    environment:
+      SALON_DB: /data/salon.db
+      SALON_DEMO: "1"
+      SALON_ADMIN_EMAIL: ${SALON_ADMIN_EMAIL:-admin@example.invalid}
+      SALON_ADMIN_PASSWORD: ${SALON_ADMIN_PASSWORD:?Set SALON_ADMIN_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:${API_PORT:-8018}:8000"
+    volumes:
+      - salon-data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+      start_period: 45s
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    environment:
+      BACKEND_URL: http://backend:8000
+      PUBLIC_SITE_URL: http://localhost:${API_PORT:-8018}
+    ports:
+      - "127.0.0.1:${UI_PORT:-8518}:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+  tests:
+    profiles: ["test"]
+    build:
+      context: .
+      target: tests
+    environment:
+      SALON_DB: /tmp/tests.db
+volumes:
+  salon-data:

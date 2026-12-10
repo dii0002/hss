@@ -1,0 +1,209 @@
+[
+  {
+    "test": "Авторизациясыз есеп",
+    "method": "GET",
+    "path": "/api/reports",
+    "expected": 401,
+    "actual": 401,
+    "response": {
+      "error": "Аккаунтыңызға кіріңіз."
+    },
+    "passed": true
+  },
+  {
+    "test": "Қызметті оқу",
+    "method": "GET",
+    "path": "/api/services/1",
+    "expected": 200,
+    "actual": 200,
+    "response": {
+      "serviceCode": "SRV-M01",
+      "categoryId": 1,
+      "description": "Бас жуу, шаш қию, сәндеу",
+      "durationMinutes": 45,
+      "id": 1,
+      "name": "Ерлердің классикалық шаш қиюы",
+      "basePrice": 5000.0,
+      "isActive": true
+    },
+    "passed": true
+  },
+  {
+    "test": "Қызмет қосу",
+    "method": "POST",
+    "path": "/api/services",
+    "expected": 201,
+    "actual": 201,
+    "response": {
+      "id": 11,
+      "serviceCode": "EVIDENCE-SAN",
+      "categoryId": 1,
+      "name": "Хаттама қызметі",
+      "description": "",
+      "basePrice": 1500.0,
+      "durationMinutes": 30,
+      "isActive": true
+    },
+    "passed": true
+  },
+  {
+    "test": "Толық өзгерту",
+    "method": "PUT",
+    "path": "/api/services/11",
+    "expected": 200,
+    "actual": 200,
+    "response": {
+      "serviceCode": "EVIDENCE-SAN",
+      "categoryId": 1,
+      "description": "",
+      "durationMinutes": 30,
+      "id": 11,
+      "name": "Хаттама қызметі",
+      "basePrice": 2000.0,
+      "isActive": true
+    },
+    "passed": true
+  },
+  {
+    "test": "Ішінара өзгерту",
+    "method": "PATCH",
+    "path": "/api/services/11",
+    "expected": 200,
+    "actual": 200,
+    "response": {
+      "serviceCode": "EVIDENCE-SAN",
+      "categoryId": 1,
+      "description": "",
+      "durationMinutes": 30,
+      "id": 11,
+      "name": "Хаттама қызметі",
+      "basePrice": 2500.0,
+      "isActive": true
+    },
+    "passed": true
+  },
+  {
+    "test": "Қызметті жою",
+    "method": "DELETE",
+    "path": "/api/services/11",
+    "expected": 204,
+    "actual": 204,
+    "response": "",
+    "passed": true
+  },
+  {
+    "test": "Жоқ нөмір",
+    "method": "GET",
+    "path": "/api/services/11",
+    "expected": 404,
+    "actual": 404,
+    "response": {
+      "error": "Қызмет табылмады."
+    },
+    "passed": true
+  },
+  {
+    "test": "Бос сұрау",
+    "method": "POST",
+    "path": "/api/services",
+    "expected": 422,
+    "actual": 422,
+    "response": {
+      "error": "Өрістердің мәндерін тексеріңіз.",
+      "fields": [
+        "serviceCode",
+        "categoryId",
+        "name",
+        "basePrice",
+        "durationMinutes"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "test": "Қате JSON",
+    "method": "POST",
+    "path": "/api/services",
+    "expected": 400,
+    "actual": 400,
+    "response": {
+      "error": "JSON пішімі дұрыс емес.",
+      "fields": [
+        "8"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "test": "Теріс баға",
+    "method": "POST",
+    "path": "/api/services",
+    "expected": 422,
+    "actual": 422,
+    "response": {
+      "error": "Өрістердің мәндерін тексеріңіз.",
+      "fields": [
+        "basePrice"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "test": "Жоқ пайдаланушы",
+    "method": "PUT",
+    "path": "/api/clients/999999",
+    "expected": 404,
+    "actual": 404,
+    "response": {
+      "error": "Жазба табылмады."
+    },
+    "passed": true
+  },
+  {
+    "test": "Бос пароль",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "expected": 422,
+    "actual": 422,
+    "response": {
+      "error": "Өрістердің мәндерін тексеріңіз.",
+      "fields": [
+        "password"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "test": "Қате логин",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "expected": 401,
+    "actual": 401,
+    "response": {
+      "error": "Кіру деректері дұрыс емес."
+    },
+    "passed": true
+  },
+  {
+    "test": "Әлсіз пароль",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "expected": 400,
+    "actual": 400,
+    "response": {
+      "error": "Құпиясөз кемінде 10 таңбадан тұрсын; тек сандарды қолданбаңыз."
+    },
+    "passed": true
+  },
+  {
+    "test": "CSRF тақырыбы жоқ",
+    "method": "POST",
+    "path": "/api/services",
+    "expected": 403,
+    "actual": 403,
+    "response": {
+      "error": "Сұрау көзіне рұқсат жоқ."
+    },
+    "passed": true
+  }
+]

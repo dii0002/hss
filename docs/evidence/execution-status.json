@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-20",
+  "full_load_scenarios": 4,
+  "full_load_http_failures": 0,
+  "full_load_exit_note": "Барлық Locust сценарийі 0 кодымен аяқталды. Ескі runner соңғы уақытша файл тазалауында WinError 32 берді; нәтижелер сақталған.",
+  "cleanup_fix_short_run_exit_code": 0,
+  "cleanup_short_run_scenarios": 4,
+  "cleanup_short_duration_seconds": 8,
+  "full_load_repeated_after_cleanup_fix": false,
+  "compose_config_exit_code": 0,
+  "docker_runtime_executed": false,
+  "github_actions_remote_executed": false,
+  "browser_visual_e2e_executed": false,
+  "browser_note": "Windows браузер URL анықталмағандықтан автоматты басқару тоқтады."
+}

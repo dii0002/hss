@@ -1,0 +1,4 @@
+DONE users=5 duration=8s requests=46 failures=0
+DONE users=20 duration=8s requests=145 failures=0
+DONE users=50 duration=8s requests=254 failures=0
+DONE users=100 duration=8s requests=357 failures=0

@@ -1,0 +1,1099 @@
+{
+  "tables": [
+    {
+      "name": "roles",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": []
+    },
+    {
+      "name": "service_categories",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "description",
+          "type": "VARCHAR(2000)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": []
+    },
+    {
+      "name": "workplaces",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "isActive",
+          "type": "BOOLEAN",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": []
+    },
+    {
+      "name": "services",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "serviceCode",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "categoryId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "service_categories.id"
+          ]
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "description",
+          "type": "VARCHAR(2000)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "basePrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "durationMinutes",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "isActive",
+          "type": "BOOLEAN",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "categoryId->service_categories.id"
+      ]
+    },
+    {
+      "name": "users",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "roleId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "roles.id"
+          ]
+        },
+        {
+          "name": "fullName",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "login",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "phoneNumber",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "address",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "passwordHash",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "sessionNonce",
+          "type": "VARCHAR(100)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "isActive",
+          "type": "BOOLEAN",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "specialty",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "color",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "createdAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "roleId->roles.id"
+      ]
+    },
+    {
+      "name": "account_security",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "userId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "verifiedEmail",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "verificationTokenHash",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "verificationExpiresAt",
+          "type": "DATETIME",
+          "nullable": true,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "verificationSentAt",
+          "type": "DATETIME",
+          "nullable": true,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "resetTokenHash",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "resetExpiresAt",
+          "type": "DATETIME",
+          "nullable": true,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "resetSentAt",
+          "type": "DATETIME",
+          "nullable": true,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "userId->users.id"
+      ]
+    },
+    {
+      "name": "appointments",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "clientId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "masterId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "workplaceId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "workplaces.id"
+          ]
+        },
+        {
+          "name": "startsAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "endsAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "notes",
+          "type": "VARCHAR(2000)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "createdAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "version",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "clientId->users.id",
+        "masterId->users.id",
+        "workplaceId->workplaces.id"
+      ]
+    },
+    {
+      "name": "audit_logs",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "actorId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "action",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "entity",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "entityId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "createdAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "actorId->users.id"
+      ]
+    },
+    {
+      "name": "client_bonuses",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "clientId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "bonusPoints",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "personalDiscountPercent",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "lastUpdatedAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "clientId->users.id"
+      ]
+    },
+    {
+      "name": "expenses",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR(100)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "description",
+          "type": "VARCHAR(500)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "amount",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "expenseDate",
+          "type": "DATE",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "isActive",
+          "type": "BOOLEAN",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "createdByUserId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "createdAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "createdByUserId->users.id"
+      ]
+    },
+    {
+      "name": "master_schedules",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "masterId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "dayOfWeek",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "startMinute",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "endMinute",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "masterId->users.id"
+      ]
+    },
+    {
+      "name": "master_services",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "masterId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "serviceId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "services.id"
+          ]
+        }
+      ],
+      "foreignKeys": [
+        "masterId->users.id",
+        "serviceId->services.id"
+      ]
+    },
+    {
+      "name": "appointment_services",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "appointmentId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "appointments.id"
+          ]
+        },
+        {
+          "name": "serviceId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "services.id"
+          ]
+        },
+        {
+          "name": "unitPrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "durationMinutes",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "appointmentId->appointments.id",
+        "serviceId->services.id"
+      ]
+    },
+    {
+      "name": "orders",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "orderNumber",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "appointmentId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "appointments.id"
+          ]
+        },
+        {
+          "name": "clientId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "masterId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "workplaceId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "workplaces.id"
+          ]
+        },
+        {
+          "name": "currentStatus",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "totalServicesPrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "materialsPrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "discountPercent",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "discountAmount",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "finalPrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "notes",
+          "type": "VARCHAR(2000)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "createdAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "appointmentId->appointments.id",
+        "clientId->users.id",
+        "masterId->users.id",
+        "workplaceId->workplaces.id"
+      ]
+    },
+    {
+      "name": "queue_entries",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "appointmentId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "appointments.id"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "arrivedAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "calledAt",
+          "type": "DATETIME",
+          "nullable": true,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "appointmentId->appointments.id"
+      ]
+    },
+    {
+      "name": "order_items",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "orderId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "orders.id"
+          ]
+        },
+        {
+          "name": "serviceId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "services.id"
+          ]
+        },
+        {
+          "name": "quantity",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "unitPrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "totalPrice",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "orderId->orders.id",
+        "serviceId->services.id"
+      ]
+    },
+    {
+      "name": "order_status_history",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "orderId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "orders.id"
+          ]
+        },
+        {
+          "name": "statusName",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "changedByUserId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "changedAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "comments",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "changedByUserId->users.id",
+        "orderId->orders.id"
+      ]
+    },
+    {
+      "name": "payments",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "orderId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "orders.id"
+          ]
+        },
+        {
+          "name": "amountPaid",
+          "type": "NUMERIC(14, 2)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "paymentMethod",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "paymentStatus",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "paymentDate",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "receivedByUserId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "requestKey",
+          "type": "VARCHAR(250)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "orderId->orders.id",
+        "receivedByUserId->users.id"
+      ]
+    },
+    {
+      "name": "reviews",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": true,
+          "foreignKeys": []
+        },
+        {
+          "name": "orderId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "orders.id"
+          ]
+        },
+        {
+          "name": "clientId",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": [
+            "users.id"
+          ]
+        },
+        {
+          "name": "rating",
+          "type": "INTEGER",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "reviewText",
+          "type": "VARCHAR(2000)",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        },
+        {
+          "name": "createdAt",
+          "type": "DATETIME",
+          "nullable": false,
+          "primaryKey": false,
+          "foreignKeys": []
+        }
+      ],
+      "foreignKeys": [
+        "clientId->users.id",
+        "orderId->orders.id"
+      ]
+    }
+  ],
+  "tableCount": 19,
+  "foreignKeyCount": 27
+}

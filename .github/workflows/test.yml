@@ -1,0 +1,55 @@
+name: SAN зертханалар 1–8
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Тәуелділіктер
+        run: pip install -r requirements.txt
+      - name: Автоматты сынақтар
+        run: python -m pytest -q --junitxml=test-results.xml
+      - name: Қауіпсіздік талдауы
+        run: python -m bandit -r app -f json -o bandit-results.json
+      - name: Қасақана ақауды тесттің анықтауы
+        run: python tests/check_mutation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-results
+          path: |
+            test-results.xml
+            bandit-results.json
+  docker:
+    runs-on: ubuntu-latest
+    needs: quality
+    env:
+      SALON_ADMIN_PASSWORD: CI-fixture-Salon2026!
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose config --quiet
+      - run: docker compose up --build -d --wait
+      - name: Контейнерлер арасындағы HTTP
+        run: docker compose exec -T frontend python -c "import requests; assert requests.get('http://backend:8000/api/public/catalog',timeout=15).status_code==200"
+      - name: Қайта іске қосылғанда деректер сақталады
+        run: |
+          docker compose restart backend
+          docker compose up -d --wait
+          curl --fail http://127.0.0.1:8018/healthz
+      - run: docker compose --profile test run --build --rm tests
+      - run: docker compose logs --no-color > docker.log
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: docker-results
+          path: docker.log
+      - run: docker compose down
+        if: always()
